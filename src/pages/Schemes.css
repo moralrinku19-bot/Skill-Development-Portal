@@ -1,0 +1,150 @@
+
+.schemes-page {
+  width: 100%;
+  color: #172554;
+}
+
+.schemes-hero {
+  background: linear-gradient(135deg, #1e40af, #2563eb);
+  color: white;
+  text-align: center;
+  padding: 75px 20px;
+}
+
+.schemes-hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.schemes-hero p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.schemes-intro {
+  max-width: 900px;
+  margin: auto;
+  padding: 55px 25px;
+  text-align: center;
+}
+
+.schemes-intro h2 {
+  font-size: 30px;
+  margin-bottom: 18px;
+}
+
+.schemes-intro p {
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.schemes-container {
+  padding: 45px 7%;
+  background: #f8fafc;
+}
+
+.schemes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.scheme-card {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s;
+}
+
+.scheme-card:hover {
+  transform: translateY(-5px);
+}
+
+.scheme-icon {
+  width: 65px;
+  height: 65px;
+  background: #dbeafe;
+  color: #2563eb;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.scheme-icon svg {
+  font-size: 36px;
+}
+
+.scheme-card h3 {
+  font-size: 21px;
+  margin-bottom: 14px;
+}
+
+.scheme-card p {
+  color: #64748b;
+  line-height: 1.7;
+  min-height: 85px;
+}
+
+.scheme-benefit {
+  background: #eff6ff;
+  padding: 13px;
+  border-radius: 7px;
+  margin: 20px 0;
+  color: #1e40af;
+  font-size: 14px;
+}
+
+.scheme-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 7px;
+  font-weight: 600;
+}
+
+.scheme-button:hover {
+  background: #1e40af;
+}
+
+.schemes-note {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #eff6ff;
+  border-left: 5px solid #2563eb;
+  border-radius: 8px;
+}
+
+.schemes-note h3 {
+  margin-bottom: 10px;
+}
+
+.schemes-note p {
+  color: #475569;
+  line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+  .schemes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .schemes-hero h1 {
+    font-size: 32px;
+  }
+
+  .schemes-note {
+    margin: 25px 15px;
+  }
+}
