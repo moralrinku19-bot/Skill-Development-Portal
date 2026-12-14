@@ -1,4 +1,3 @@
-
 import React from "react";
 import { HashRouter, Routes, Route, Link } from "react-router-dom";
 
@@ -16,7 +15,6 @@ import Register from "./pages/Register";
 import AdminDashboard from "./pages/AdminDashboard";
 
 import "./App.css";
-import "./pages/Pages.css";
 
 function App() {
   return (
